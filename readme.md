@@ -14,5 +14,5 @@
 -- git switch (branch name)
 -- git merge (branch name)
 -- git remote add origin (url)
--- git push -u origin master
+-- git push -u origin master/main
 -- git pull
